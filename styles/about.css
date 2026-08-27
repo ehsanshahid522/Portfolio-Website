@@ -1,0 +1,8 @@
+.intro-section {
+    min-height: 75vh;
+}
+
+.about-box {
+    display: grid;
+    gap: 18px;
+}
