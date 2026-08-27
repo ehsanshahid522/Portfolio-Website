@@ -3,9 +3,11 @@
 const menuBtn = document.getElementById("menu-btn");
 const navLinks = document.querySelector(".nav-links");
 
-menuBtn.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
-});
+if (menuBtn && navLinks) {
+    menuBtn.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+}
 
 
 // Contact Form
@@ -13,7 +15,8 @@ menuBtn.addEventListener("click", () => {
 const contactForm = document.getElementById("contact-form");
 const formMessage = document.getElementById("form-message");
 
-contactForm.addEventListener("submit", function (event) {
+if (contactForm && formMessage) {
+    contactForm.addEventListener("submit", function (event) {
 
     event.preventDefault();
 
@@ -38,4 +41,5 @@ projectButtons.forEach((button) => {
 
     });
 
-});
+    });
+}

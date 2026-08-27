@@ -7,6 +7,7 @@
     <title>My Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles/home.css">
 </head>
 
 <body>
@@ -16,10 +17,10 @@
         <div class="logo">EHSAN.</div>
 
         <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
 
         <button id="menu-btn">☰</button>
@@ -27,7 +28,8 @@
 
 
     <!-- Hero Section -->
-    <section id="home" class="hero">
+    <main>
+    <section class="hero">
 
         <div class="hero-content">
             <p class="small-text">Hello, I am</p>
@@ -41,111 +43,13 @@
             </p>
 
             <div class="buttons">
-                <a href="#projects" class="btn primary">View Projects</a>
-                <a href="#contact" class="btn secondary">Contact Me</a>
+                <a href="projects.html" class="btn primary">View Projects</a>
+                <a href="contact.html" class="btn secondary">Contact Me</a>
             </div>
         </div>
 
     </section>
-
-
-    <!-- About -->
-    <section id="about" class="section">
-
-        <h2 class="section-title">About Me</h2>
-
-        <div class="about-box">
-            <p>
-                I am a passionate MERN Stack Developer who enjoys building
-                modern and responsive websites. I work with HTML, CSS,
-                JavaScript, React, Node.js, Express and MongoDB.
-            </p>
-        </div>
-
-    </section>
-
-
-    <!-- Projects -->
-    <section id="projects" class="section">
-
-        <h2 class="section-title">My Projects</h2>
-
-        <div class="projects-container">
-
-            <div class="project-card">
-                <h3>Portfolio Website</h3>
-
-                <p>
-                    A modern responsive portfolio website built using
-                    HTML, CSS and JavaScript.
-                </p>
-
-                <button class="project-btn">View Project</button>
-            </div>
-
-
-            <div class="project-card">
-                <h3>E-Commerce Website</h3>
-
-                <p>
-                    A modern shopping website with products and responsive design.
-                </p>
-
-                <button class="project-btn">View Project</button>
-            </div>
-
-
-            <div class="project-card">
-                <h3>Social Media App</h3>
-
-                <p>
-                    A MERN Stack social media application with authentication.
-                </p>
-
-                <button class="project-btn">View Project</button>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Contact -->
-    <section id="contact" class="section">
-
-        <h2 class="section-title">Contact Me</h2>
-
-        <form id="contact-form">
-
-            <input
-                type="text"
-                id="name"
-                placeholder="Enter your name"
-                required
-            >
-
-            <input
-                type="email"
-                id="email"
-                placeholder="Enter your email"
-                required
-            >
-
-            <textarea
-                id="message"
-                placeholder="Enter your message"
-                required
-            ></textarea>
-
-            <button type="submit" class="btn primary">
-                Send Message
-            </button>
-
-        </form>
-
-        <p id="form-message"></p>
-
-    </section>
+    </main>
 
 
     <!-- Footer -->
