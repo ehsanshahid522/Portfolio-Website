@@ -1,0 +1,7 @@
+.hero {
+    background: radial-gradient(circle at 80% 30%, #193b4a 0, #0f172a 35%);
+}
+
+.hero h2 {
+    max-width: 620px;
+}

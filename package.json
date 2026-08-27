@@ -1,0 +1,14 @@
+{
+  "name": "assignment-3",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lint:html": "htmlhint \"**/*.html\" --config .htmlhintrc.json",
+    "lint:css": "stylelint \"**/*.css\" --config .stylelintrc.json",
+    "lint": "npm run lint:html && npm run lint:css"
+  },
+  "devDependencies": {
+    "htmlhint": "^1.1.4",
+    "stylelint": "^16.25.0"
+  }
+}

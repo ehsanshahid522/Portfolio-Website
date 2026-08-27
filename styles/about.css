@@ -1,0 +1,13 @@
+.intro-section {
+    min-height: 75vh;
+}
+
+.about-box {
+    display: grid;
+    gap: 18px;
+}
+
+.about-highlight {
+    color: #38bdf8;
+    font-weight: bold;
+}

@@ -1,0 +1,12 @@
+.page-content .section {
+    min-height: 75vh;
+}
+
+.project-card h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.project-card {
+    border-top: 3px solid #38bdf8;
+}
